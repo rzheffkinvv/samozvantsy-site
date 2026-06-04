@@ -1,0 +1,218 @@
+[
+  {
+    "title": "Общий круг",
+    "caption": "Взгляд сверху на группу: хороший кадр для первого экрана и общего образа сообщества.",
+    "section": "Главная",
+    "project": "Сообщество",
+    "year": "2024",
+    "image": "assets/images/gallery/home-community-circle.jpg",
+    "consentStatus": "selected"
+  },
+  {
+    "title": "Фестивальная энергия",
+    "caption": "Живой групповой кадр с открытой игровой энергией.",
+    "section": "Главная",
+    "project": "Фестиваль",
+    "year": "",
+    "image": "assets/images/gallery/home-festival-energy.jpg",
+    "consentStatus": "selected"
+  },
+  {
+    "title": "Андрей Новохатский",
+    "caption": "Портрет центральной фигуры практики.",
+    "section": "Люди",
+    "project": "Портреты",
+    "year": "2023",
+    "image": "assets/images/gallery/people-andrey-portrait.jpg",
+    "consentStatus": "selected"
+  },
+  {
+    "title": "Жёлтый клоун",
+    "caption": "Крупный живой портрет с уличной/фестивальной фактурой.",
+    "section": "Люди",
+    "project": "Портреты",
+    "year": "2023",
+    "image": "assets/images/gallery/people-yellow-clown.jpg",
+    "consentStatus": "selected"
+  },
+  {
+    "title": "Улыбка в шляпе",
+    "caption": "Портрет для страницы людей и фотоархива.",
+    "section": "Люди",
+    "project": "Портреты",
+    "year": "2023",
+    "image": "assets/images/gallery/people-smiling-portrait.jpg",
+    "consentStatus": "selected"
+  },
+  {
+    "title": "Четыре носа",
+    "caption": "Групповой портрет с камерной, неофициальной энергией.",
+    "section": "Люди",
+    "project": "Портреты",
+    "year": "2024",
+    "image": "assets/images/gallery/people-four-noses.jpg",
+    "consentStatus": "selected"
+  },
+  {
+    "title": "Цветы и нос",
+    "caption": "Портрет артиста: спокойный, странный и очень человеческий.",
+    "section": "Люди",
+    "project": "Портреты",
+    "year": "2024",
+    "image": "assets/images/gallery/people-red-nose-flowers.jpg",
+    "consentStatus": "selected"
+  },
+  {
+    "title": "Дуэт",
+    "caption": "Тёплый парный кадр для живого архива группы.",
+    "section": "Люди",
+    "project": "Портреты",
+    "year": "",
+    "image": "assets/images/gallery/people-duo-selfie.jpg",
+    "consentStatus": "selected"
+  },
+  {
+    "title": "Сценический круг",
+    "caption": "Перформативный кадр с сильной пластикой и групповой композицией.",
+    "section": "Перформансы",
+    "project": "Перформансы и кабаре",
+    "year": "2023",
+    "image": "assets/images/gallery/performances-stage-circle.jpg",
+    "consentStatus": "selected"
+  },
+  {
+    "title": "Линейка персонажей",
+    "caption": "Сценическая семейка после выхода.",
+    "section": "Перформансы",
+    "project": "Перформансы и кабаре",
+    "year": "2023",
+    "image": "assets/images/gallery/performances-lineup.jpg",
+    "consentStatus": "selected"
+  },
+  {
+    "title": "Двор как сцена",
+    "caption": "Открытое пространство, зрители рядом, контакт без рампы.",
+    "section": "Перформансы",
+    "project": "Перформансы и кабаре",
+    "year": "2024",
+    "image": "assets/images/gallery/performances-courtyard-duo.jpg",
+    "consentStatus": "selected"
+  },
+  {
+    "title": "Цветная сцена",
+    "caption": "Яркий групповой кадр для раздела перформансов.",
+    "section": "Перформансы",
+    "project": "Перформансы и кабаре",
+    "year": "2024",
+    "image": "assets/images/gallery/performances-color-stage.jpg",
+    "consentStatus": "selected"
+  },
+  {
+    "title": "Белое платье",
+    "caption": "Театральный кадр с выразительным движением.",
+    "section": "Перформансы",
+    "project": "Перформансы и кабаре",
+    "year": "",
+    "image": "assets/images/gallery/performances-white-dress.jpg",
+    "consentStatus": "selected"
+  },
+  {
+    "title": "Контакт с залом",
+    "caption": "Клоунская игра на границе сцены и зрителей.",
+    "section": "Перформансы",
+    "project": "Перформансы и кабаре",
+    "year": "2022",
+    "image": "assets/images/gallery/performances-audience-contact.jpg",
+    "consentStatus": "selected"
+  },
+  {
+    "title": "Трио на сцене",
+    "caption": "Кадр с хорошей читаемостью персонажей и костюмов.",
+    "section": "Перформансы",
+    "project": "Перформансы и кабаре",
+    "year": "2022",
+    "image": "assets/images/gallery/performances-trio-stage.jpg",
+    "consentStatus": "selected"
+  },
+  {
+    "title": "Открытый круг",
+    "caption": "Фестиваль/лаборатория как общий процесс на природе.",
+    "section": "Фестиваль",
+    "project": "Фестиваль",
+    "year": "2023",
+    "image": "assets/images/gallery/festival-open-circle.jpg",
+    "consentStatus": "selected"
+  },
+  {
+    "title": "Трио на траве",
+    "caption": "Близкий кадр с игрой, масками и телесной свободой.",
+    "section": "Фестиваль",
+    "project": "Фестиваль",
+    "year": "2023",
+    "image": "assets/images/gallery/festival-close-trio.jpg",
+    "consentStatus": "selected"
+  },
+  {
+    "title": "Сидящая семейка",
+    "caption": "Спокойный фестивальный кадр для архива практик.",
+    "section": "Фестиваль",
+    "project": "Фестиваль",
+    "year": "2023",
+    "image": "assets/images/gallery/festival-seated-group.jpg",
+    "consentStatus": "selected"
+  },
+  {
+    "title": "Игра с верёвкой",
+    "caption": "Групповая практика на открытом воздухе.",
+    "section": "Фестиваль",
+    "project": "Фестиваль",
+    "year": "2024",
+    "image": "assets/images/gallery/festival-rope-play.jpg",
+    "consentStatus": "selected"
+  },
+  {
+    "title": "Ранний сценический кадр",
+    "caption": "Вертикальная фотография для исторического слоя архива.",
+    "section": "Архив",
+    "project": "Архив",
+    "year": "2022",
+    "image": "assets/images/gallery/archive-early-stage.jpg",
+    "consentStatus": "selected"
+  },
+  {
+    "title": "Группа 2022",
+    "caption": "Групповой кадр раннего периода.",
+    "section": "Архив",
+    "project": "Архив",
+    "year": "2022",
+    "image": "assets/images/gallery/archive-group-2022.jpg",
+    "consentStatus": "selected"
+  },
+  {
+    "title": "Два красных носа",
+    "caption": "Тёплый архивный дуэт.",
+    "section": "Архив",
+    "project": "Архив",
+    "year": "2023",
+    "image": "assets/images/gallery/archive-red-noses-duo.jpg",
+    "consentStatus": "selected"
+  },
+  {
+    "title": "Селфи семейки",
+    "caption": "Неформальный групповой кадр, важный для ощущения сообщества.",
+    "section": "Архив",
+    "project": "Архив",
+    "year": "2023",
+    "image": "assets/images/gallery/archive-selfie-group.jpg",
+    "consentStatus": "selected"
+  },
+  {
+    "title": "Чёрно-белый групповой портрет",
+    "caption": "Архивный кадр с мягкой семейной атмосферой.",
+    "section": "Архив",
+    "project": "Архив",
+    "year": "2023",
+    "image": "assets/images/gallery/archive-black-white-group.jpg",
+    "consentStatus": "selected"
+  }
+]

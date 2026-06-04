@@ -1,0 +1,14 @@
+[
+  {
+    "itemType": "photo",
+    "itemId": "manual-gallery-items",
+    "status": "not-added",
+    "note": "Фотографии добавляются вручную только после проверки согласий."
+  },
+  {
+    "itemType": "story",
+    "itemId": "hospital-stories",
+    "status": "needs-review",
+    "note": "Больничные истории требуют отдельной редакторской проверки перед публикацией."
+  }
+]

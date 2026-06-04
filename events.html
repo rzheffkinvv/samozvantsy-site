@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Афиша — Клоуны Самозванцы</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="events">
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="nose" aria-hidden="true"></span><span>Клоуны Самозванцы</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Меню</button>
+    <nav class="site-nav" id="site-nav" aria-label="Основная навигация">
+      <a href="about.html">Кто мы</a>
+      <a href="clownado.html">Клоуна-DO</a>
+      <a href="people.html">Люди</a>
+      <a href="projects.html">Проекты</a>
+      <a href="stories.html">Истории</a>
+      <a href="events.html" aria-current="page">Афиша</a>
+      <a href="contacts.html">Контакты</a>
+    </nav>
+  </header>
+
+  <main class="page-shell">
+    <section class="page-hero">
+      <p class="eyebrow">афиша</p>
+      <h1>Будущие встречи, практики и выступления</h1>
+      <p class="lead">Здесь только будущие события группы: лаборатории, кабаре, перформансы, практики и открытые встречи. Архивные события живут в историях и проектах.</p>
+    </section>
+    <section class="content-section">
+      <div class="card-grid" id="events-list" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><p>Клоуны Самозванцы</p><p>Афиша подключена к `data/events.json`.</p></footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
